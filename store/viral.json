@@ -1,0 +1,120 @@
+{
+  "updated": "2026-12-29",
+  "candidates": [
+    {
+      "store": "Wavytalk",
+      "url": "https://wavytalk.com",
+      "product": "Steam Sesh",
+      "evidence": {
+        "views": 9600000,
+        "views_source": "https://rapidtok.com/resources/tiktok-shop-top-products/beauty-personal-care",
+        "ad_count": 897,
+        "est_monthly_revenue": 2500000.0,
+        "revenue_source": "https://brandsearch.co/brands/wavytalk.com",
+        "first_seen": "2025-09-11",
+        "price": 79.0
+      },
+      "score": 72,
+      "why": [
+        "+22 views 9.6M",
+        "+0 first seen 474 days ago",
+        "+20 897 active ads",
+        "+15 price $79.00 (band $20.00-$80.00)",
+        "+15 est revenue $2.5M/mo"
+      ],
+      "note": "views: @its.sopink video, 30 days to 17 Dec, per RapidTok"
+    },
+    {
+      "store": "TYMO Beauty",
+      "url": "https://tymobeauty.com",
+      "product": "CURLPRO PLUS",
+      "evidence": {
+        "views": 5900000,
+        "views_source": "https://www.tiktok.com/@michelledemoda/video/7521560688930671886",
+        "ad_count": 4272,
+        "est_monthly_revenue": 3300000.0,
+        "revenue_source": "https://brandsearch.co/brands/tymobeauty.com",
+        "first_seen": "2025-03-10",
+        "price": 99.99
+      },
+      "score": 64,
+      "why": [
+        "+22 views 5.9M",
+        "+0 first seen 659 days ago",
+        "+20 4272 active ads",
+        "+7 price $99.99 (band $20.00-$80.00)",
+        "+15 est revenue $3.3M/mo"
+      ],
+      "note": ""
+    },
+    {
+      "store": "PHOFAY",
+      "url": "https://phofay.com",
+      "product": "Hair Removal Spray + After Shave Gel",
+      "evidence": {
+        "views": 27700000,
+        "views_source": "https://rapidtok.com/resources/tiktok-shop-top-products/beauty-personal-care",
+        "ad_count": 0,
+        "est_monthly_revenue": 2700000.0,
+        "revenue_source": "https://rapidtok.com/resources/tiktok-shop-top-products/beauty-personal-care",
+        "first_seen": null,
+        "price": 31.34
+      },
+      "score": 60,
+      "why": [
+        "+30 views 27.7M",
+        "+0 first seen unknown",
+        "+0 0 active ads",
+        "+15 price $31.34 (band $20.00-$80.00)",
+        "+15 est revenue $2.7M/mo"
+      ],
+      "note": "revenue: this product on TikTok Shop only"
+    },
+    {
+      "store": "Smooche",
+      "url": "https://smooche.com",
+      "product": "Color Changing Foundation",
+      "evidence": {
+        "views": 3058,
+        "views_source": "https://www.tiktok.com/@e.shoe/video/7638389239582903582",
+        "ad_count": 5076,
+        "est_monthly_revenue": 39700000.0,
+        "revenue_source": "https://brandsearch.co/brands/smooche.com",
+        "first_seen": "2025-07-08",
+        "price": 49.0
+      },
+      "score": 53,
+      "why": [
+        "+3 views 3.1K",
+        "+0 first seen 539 days ago",
+        "+20 5076 active ads",
+        "+15 price $49.00 (band $20.00-$80.00)",
+        "+15 est revenue $39.7M/mo"
+      ],
+      "note": "revenue is a low-confidence third-party estimate"
+    },
+    {
+      "store": "Dr.Melaxin",
+      "url": "https://rapidtok.com",
+      "product": "Calcium Dark Spot Eye Cream",
+      "evidence": {
+        "views": 9300000,
+        "views_source": "https://rapidtok.com/resources/tiktok-shop-top-products/beauty-personal-care",
+        "ad_count": 0,
+        "est_monthly_revenue": 4800000.0,
+        "revenue_source": "https://rapidtok.com/resources/tiktok-shop-top-products/beauty-personal-care",
+        "first_seen": null,
+        "price": 31.2
+      },
+      "score": 52,
+      "why": [
+        "+22 views 9.3M",
+        "+0 first seen unknown",
+        "+0 0 active ads",
+        "+15 price $31.20 (band $20.00-$80.00)",
+        "+15 est revenue $4.8M/mo"
+      ],
+      "note": "official store address not verified; revenue: this product on TikTok Shop only"
+    }
+  ]
+}
