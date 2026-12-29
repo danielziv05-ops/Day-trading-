@@ -1,0 +1,80 @@
+{
+  "product": "Steam Straightening Brush",
+  "quotes": [
+    {
+      "id": "Q1",
+      "supplier": "Qingtian Minghui Electronics",
+      "url": "https://cnhairstraightener.en.made-in-china.com/product/PLVUbXFvMDWK/China-Professional-Steam-Hair-Straightening-Brush-with-4-Heat-Settings-Detachable-Water-Tank-Anti-Frizz-Hair-Straightener-for-Salon.html",
+      "title": "Professional Steam Hair Straightening Brush with 4 Heat Settings & Detachable Water Tank Anti-Frizz Hair Straightener for Salon",
+      "unit_cost": 13.5,
+      "ship_per_unit": 20.46,
+      "moq": 30,
+      "lead_days": 21,
+      "rating": 5.0,
+      "orders": null,
+      "certs": [],
+      "landed": 33.96,
+      "margin_pct": null,
+      "added": "2026-12-29"
+    },
+    {
+      "id": "Q2",
+      "supplier": "Wenzhou Boyo Electric Appliance",
+      "url": "https://wzboyo.en.made-in-china.com/product/HuARCxVcJDhP/China-Negative-Ion-Steam-Hot-Comb-LCD-Adjustable-Temperature.html",
+      "title": "Negative Ion Steam Hot Comb LCD Adjustable Temperature",
+      "unit_cost": 7.85,
+      "ship_per_unit": 20.46,
+      "moq": 500,
+      "lead_days": 30,
+      "rating": null,
+      "orders": null,
+      "certs": [],
+      "landed": 28.31,
+      "margin_pct": null,
+      "added": "2026-12-29"
+    },
+    {
+      "id": "Q3",
+      "supplier": "Shenzhen Baiyisen Health Technology",
+      "url": "https://baiyisen.en.made-in-china.com/product/ZUBRpGAMAKcd/China-Steam-Hair-Straightener-Brush-Ionic-Straightening-for-Smooth-Frizz-Free-Hair-Fast-Heating-4-Adjustable-Temperature-Anti-Scald-Design.html",
+      "title": "Steam Hair Straightener Brush Ionic Straightening for Smooth, Frizz-Free Hair, Fast Heating, 4 Adjustable Temperature, Anti-Scald Design",
+      "unit_cost": 24.0,
+      "ship_per_unit": 22.91,
+      "moq": 1000,
+      "lead_days": 35,
+      "rating": 5.0,
+      "orders": null,
+      "certs": [
+        "CE",
+        "FCC"
+      ],
+      "landed": 46.91,
+      "margin_pct": null,
+      "added": "2026-12-29"
+    },
+    {
+      "id": "Q4",
+      "supplier": "Guangzhou Umei Technology",
+      "url": "https://umeiphairdryer.en.made-in-china.com/product/SPHRdpuCkVhO/China-Veganlizz-Professional-ElectricSteam-Straightener-Brush-3-in-1-Steam-Hot-Comb-for-Damaged-Hair.html",
+      "title": "Veganlizz Professional ElectricSteam Straightener Brush, 3-in-1 Steam Hot Comb for Damaged Hair",
+      "unit_cost": 16.0,
+      "ship_per_unit": 40.06,
+      "moq": 2000,
+      "lead_days": 30,
+      "rating": 5.0,
+      "orders": null,
+      "certs": [
+        "CE",
+        "FCC",
+        "RoHS"
+      ],
+      "landed": 56.06,
+      "margin_pct": null,
+      "added": "2026-12-29"
+    }
+  ],
+  "picked": "",
+  "sample": {},
+  "checks": {},
+  "shipping_estimate": "Market: Israel. ship is NOT a supplier quote. Planning estimate per unit: air $14/kg on listed gross weight (Q2 weight not listed, 0.6 kg assumed) + ILS 40 local delivery, at USD/ILS 3.318 (2026-12-29). Excludes VAT, customs duty (rate not verified), Israeli standards approval and customs broker."
+}
