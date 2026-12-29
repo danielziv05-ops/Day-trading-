@@ -1,0 +1,223 @@
+{
+  "store": "Wavytalk",
+  "url": "https://wavytalk.com",
+  "fetched": "2026-12-29",
+  "platform": "shopify",
+  "offers": [
+    {
+      "type": "percent_off",
+      "value": 48,
+      "text": "Up to 48% OFF SITEWIDE"
+    },
+    {
+      "type": "bundle",
+      "value": true,
+      "text": "Bundle & Save"
+    },
+    {
+      "type": "percent_off",
+      "value": 34,
+      "text": "34% off using code:"
+    },
+    {
+      "type": "percent_off",
+      "value": 25,
+      "text": "25% off using code:"
+    },
+    {
+      "type": "percent_off",
+      "value": 30,
+      "text": "30% off using code:"
+    },
+    {
+      "type": "percent_off",
+      "value": 35,
+      "text": "35% off using code:"
+    },
+    {
+      "type": "percent_off",
+      "value": 39,
+      "text": "39% off using code:"
+    },
+    {
+      "type": "percent_off",
+      "value": 48,
+      "text": "48% off using code:"
+    },
+    {
+      "type": "free_shipping",
+      "value": true,
+      "text": "Fast & Free Shipping"
+    },
+    {
+      "type": "free_shipping",
+      "value": true,
+      "text": "Free shipping on U.S. orders over $45"
+    },
+    {
+      "type": "free_shipping",
+      "value": true,
+      "text": "Free Shipping"
+    },
+    {
+      "type": "free_gift",
+      "value": true,
+      "text": "Your First Free Gift"
+    }
+  ],
+  "announcement": "Days | Mins | Secs | Up to 48% OFF SITEWIDE | NEW YEAR'S SALE | Free Fast Shipping on $45+ U.S. Orders",
+  "pixels": [
+    "Meta Pixel",
+    "Google tag",
+    "Google Tag Manager",
+    "Microsoft Advertising UET"
+  ],
+  "apps": [
+    "Klaviyo (email, SMS)",
+    "Judge.me (reviews)",
+    "Afterpay (pay later)",
+    "Klarna (pay later)",
+    "Shop Pay"
+  ],
+  "price_points": [
+    45.0,
+    69.0,
+    79.0,
+    79.99,
+    99.0,
+    99.99,
+    129.0,
+    179.0,
+    239.0,
+    259.0,
+    369.0,
+    399.0
+  ],
+  "ads": [
+    {
+      "platform": "meta",
+      "link": "https://www.facebook.com/ads/library/?id=2465466284225040",
+      "hook": "🚨WAVYTALK Blowout Boost Sale NOW!",
+      "format": "video 56s",
+      "first_seen": "2026-12-25",
+      "last_seen": null,
+      "creator": "",
+      "note": "",
+      "id": "ad1"
+    },
+    {
+      "platform": "meta",
+      "link": "https://www.facebook.com/ads/library/?id=3009661162752117",
+      "hook": "Absolutely gratifying! From straight to curly, If you want to switch up your style, Wavytalk is the tool for you.",
+      "format": "video 56s",
+      "first_seen": "2026-12-25",
+      "last_seen": null,
+      "creator": "",
+      "note": "",
+      "id": "ad2"
+    },
+    {
+      "platform": "meta",
+      "link": "https://www.facebook.com/ads/library/?id=1649612079742395",
+      "hook": "the best hair tool 💛 @wavytalkofficial",
+      "format": "partnership video 46s",
+      "first_seen": "2026-12-25",
+      "last_seen": null,
+      "creator": "",
+      "note": "",
+      "id": "ad3"
+    },
+    {
+      "platform": "meta",
+      "link": "https://www.facebook.com/ads/library/?id=1036592722246792",
+      "hook": "the best hair tool 💛 @wavytalkofficial",
+      "format": "partnership video 46s",
+      "first_seen": "2026-12-25",
+      "last_seen": null,
+      "creator": "",
+      "note": "",
+      "id": "ad4"
+    },
+    {
+      "platform": "meta",
+      "link": "https://www.facebook.com/ads/library/?id=1492022682311472",
+      "hook": "New tool from @wavytalkofficial this is the Power Waver and I’m absolutely in love with it.",
+      "format": "partnership video",
+      "first_seen": "2026-12-25",
+      "last_seen": null,
+      "creator": "",
+      "note": "",
+      "id": "ad5"
+    }
+  ],
+  "hooks": [
+    "the best hair tool 💛 @wavytalkofficial",
+    "Absolutely gratifying! From straight to curly, If you want to switch up your style, Wavytalk is the tool for you.",
+    "New tool from @wavytalkofficial this is the Power Waver and I’m absolutely in love with it.",
+    "🚨WAVYTALK Blowout Boost Sale NOW!"
+  ],
+  "channels": {
+    "meta": 100.0
+  },
+  "summary": [
+    "Platform: shopify",
+    "Announcement bar: Days | Mins | Secs | Up to 48% OFF SITEWIDE | NEW YEAR'S SALE | Free Fast Shipping on $45+ U.S. Orders",
+    "Offers on the homepage: 48% off, bundle, 34% off, 25% off, 30% off, 35% off, 39% off, free shipping, free gift",
+    "Price points: $45.00 to $399.00 (12 distinct)",
+    "Pixels: Meta Pixel, Google tag, Google Tag Manager, Microsoft Advertising UET (can measure ads on google, meta, microsoft)",
+    "Apps: Klaviyo (email, SMS), Judge.me (reviews), Afterpay (pay later), Klarna (pay later), Shop Pay",
+    "Ads recorded: 5; channel share meta 100%",
+    "Top hook: \"the best hair tool 💛 @wavytalkofficial\"",
+    "Cadence: 5 new ads in the last 28 days (1.2 a week)",
+    "Longest running: \"🚨WAVYTALK Blowout Boost Sale NOW!\", 4 days"
+  ],
+  "text_sample": [
+    "Wavytalk | Hair Tools & Beauty Devices for Salon-Quality Styles Visa Mastercard American Express JCB Discover Diners Club PayPal Shop Pay Afterpay Klarna Affirm",
+    "Up to 48% OFF SITEWIDE",
+    "Free Fast Shipping on $45+ U.S. Orders",
+    "Student & Key Worker Discount",
+    "Airshape Pro Signature Air Styler Set",
+    "Airshape Pro Roller Air Styler Set",
+    "Healthier Styling for Every Day",
+    "Airflow Styler Pencil Flat Iron",
+    "Wavytalk | Hair Tools & Beauty Devices for Salon-Quality Styles",
+    "For more information, please click here: /pages/sale",
+    "For more information, please click here: /products/thermal-brush",
+    "For more information, please click here: /products/glow-time-led-mask",
+    "For more information, please click here: /products/airshape-pro-signature-airstyler-set",
+    "1.5 Inch Ionic Thermal Brush",
+    "Rose Gold / US Plug",
+    "Rose Gold / UK Plug",
+    "Rose Gold / EU Plug",
+    "Rose Gold / AU Plug",
+    "Rose Gold / MX Plug",
+    "Rose Gold / CA Plug",
+    "Rose Gold / JP Plug",
+    "Find your next look and make time for your beauty ritual.",
+    "5-in-1 Hot Air Brush Set",
+    "Fast Drying Hair Dryer With Attachments",
+    "Dark Gray / US Plug",
+    "Dark Gray / UK Plug",
+    "Dark Gray / EU Plug",
+    "Dark Gray / AU Plug",
+    "Dark Gray / JP Plug",
+    "Dark Gray / CA Plug",
+    "DON'T TAKE OUR WORD FOR IT",
+    "Meet the hair tools everyone's talking about",
+    "1.75 Inch Ionic Thermal Brush",
+    "Full-Volume Blowouts, Manicures & More: Inside Our Airshape Pro NYC Pop-Up",
+    "Holiday Gifts: 8 Christmas Gift Ideas for Hair and Beauty Lovers",
+    "Why Is My Hair So Frizzy? 8 Causes and What to Do",
+    "Crimped Hair Is Back: How to Style It for a Modern Look in 2026",
+    "With 5M+ customers worldwide, we're a growing community that's redefining what beauty tools can be. From innovative hair tools to beauty essentials, we're here to spark conversation, inspire self-expression, and help you create your look, your way.",
+    "Free shipping on U.S. orders over $45",
+    "Quick, convenient, and flexible support",
+    "Style with peace of mind",
+    "Hassle-free returns within 30 days",
+    "Unlock Your NEW YEAR'S SALE Perks",
+    "Sign up for your exclusive offers, updates through NEW YEAR and styling tips from Wavytalk",
+    "Wavytalk’s 7 Days of Giveaways ft. BYOMA",
+    "to save on your order.",
+    "Tier Gift cannot be stacked"
+  ]
+}
